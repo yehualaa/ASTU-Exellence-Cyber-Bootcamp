@@ -1,14 +1,5 @@
 # AEC Cyber Bootcamp — Day 1 Assignment: Information Security Risk Assessment
 
-| Field | Details |
-| :--- | :--- |
-| **Student Name** | Yehualeshet Temesgen |
-| **Institution** | Adama Science and Technology University (ASTU) |
-| **Student ID** | `ugr/40753/18` |
-| **Date** | December 4, 2026 |
-
----
-
 ## Overview
 
 ```text
