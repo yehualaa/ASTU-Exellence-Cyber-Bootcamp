@@ -55,7 +55,7 @@ Decrypted message: Hello
 
 ## Screenshot Proof
 
-![Terminal execution showing xor_decrypt.py decrypting both test cases](images/xor_decrypt_test.png)
+![https://github.com/yehualaa/ASTU-Exellence-Cyber-Bootcamp/blob/main/XOR_decryption_Python_Code/xor_decrypt_test.png?raw=true]
 
 ## Repository Structure
 
