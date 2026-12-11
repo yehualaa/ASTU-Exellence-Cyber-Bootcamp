@@ -54,6 +54,8 @@ Decrypted message: Hello
 ```
 
 ## Screenshot Proof
+![Uploading image.png…]()
+
 
 ![https://github.com/yehualaa/ASTU-Exellence-Cyber-Bootcamp/blob/main/XOR_decryption_Python_Code/xor_decrypt_test.png?raw=true]
 
